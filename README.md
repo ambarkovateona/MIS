@@ -1,17 +1,18 @@
-# exam_schedule_233231
+# Exam Schedule - 233231
 
-A new Flutter project.
+Lab 1 for Mobile Information Systems. A Flutter app that shows an exam schedule.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- List of 15 exams, sorted chronologically
+- Each exam shows the subject, date, time and rooms
+- Past exams are grey, upcoming exams are blue
+- Badge at the bottom with the total number of exams
+- Tapping an exam opens a details screen showing the time left until the exam ("X days, Y hours")
 
-A few resources to get you started if this is your first Flutter project:
+<img width="1080" height="2400" alt="list_exams" src="https://github.com/user-attachments/assets/c619cf41-534a-4911-8379-300073f0cfb8" />
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<img width="1080" height="2400" alt="exam_details_future" src="https://github.com/user-attachments/assets/ff94865c-6c34-439d-80fe-9695d52af9b2" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1080" height="2400" alt="exam_details_past" src="https://github.com/user-attachments/assets/feee9909-d279-4a6c-9149-0e61c5347691" />
+
